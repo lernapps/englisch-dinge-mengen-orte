@@ -46,9 +46,6 @@ blocks:
             correct: false
             info: "„Sie sind dort“ wäre die Mehrzahl. Hier steht a box, also ein Ding."
         explanation: there is sagt, dass es etwas an einem Ort gibt.
-        links:
-          - title: Lernlandkarte Englisch · There is und there are
-            url: https://lernapps.net/apps/map/englisch/c/there-is-are/
   - type: section
     id: neu
     title: There is bei einer Kiste, there are bei vielen
@@ -157,18 +154,12 @@ blocks:
         items: [Is, there, any, juice, on, the, shelf?]
         explanation: In der Frage steht Is vor there. Dann kommt das Etikett any mit dem Ding und zuletzt der Ort.
         hint: Die Frage beginnt mit Is. Der Ort steht am Ende.
-        links:
-          - title: Lernlandkarte Englisch · There is und there are
-            url: https://lernapps.net/apps/map/englisch/c/there-is-are/
       - type: true-false
         id: there-zwei
         text: "Mr Hill sagt: „There is two bags under the table.“ Stimmt das?"
         answer: false
         hint: Schau in den Kasten „Merke“. Wie viele Taschen sind es, und welche Form passt dazu?
         explanation: Es sind zwei Taschen, also mehrere. Dafür heißt es there are two bags.
-        links:
-          - title: Lernlandkarte Englisch · There is und there are
-            url: https://lernapps.net/apps/map/englisch/c/there-is-are/
       - type: language-task
         id: there-hoeren
         languages: { source: de, target: en }

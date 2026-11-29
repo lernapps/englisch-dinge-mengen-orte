@@ -48,9 +48,6 @@ blocks:
             correct: false
             info: "Mr Hill steht nicht auf dem Schild. Auf dem Schild steht nur Ellie."
         explanation: Name plus ’s sagt, wem etwas gehört. Ellie’s box ist Ellies Kiste.
-        links:
-          - title: Lernlandkarte Englisch · S-Genitiv und of
-            url: https://lernapps.net/apps/map/englisch/c/genitiv/
   - type: section
     id: neu
     title: ’s, s’ und of auf dem Namensschild
@@ -129,9 +126,6 @@ blocks:
         distractors: [the boy's room]
         explanation: Bei einer Person steht ’s, bei mehreren mit -s nur ’, bei children wieder ’s und bei einem Gegenstand meistens of.
         hint: Frage dich, zu wem es gehört und ob es eine Person oder mehrere sind.
-        links:
-          - title: Lernlandkarte Englisch · S-Genitiv und of
-            url: https://lernapps.net/apps/map/englisch/c/genitiv/
       - type: language-task
         id: genitiv-schreiben
         languages: { source: de, target: en }
@@ -168,9 +162,6 @@ blocks:
         answer: false
         hint: Schau auf die Stelle des Apostrophs. Steht er vor oder hinter dem s?
         explanation: Der Apostroph steht hinter dem s von girls. Darum sind es mehrere Mädchen. Für ein einziges Mädchen würde girl’s room stehen.
-        links:
-          - title: Lernlandkarte Englisch · S-Genitiv und of
-            url: https://lernapps.net/apps/map/englisch/c/genitiv/
       - type: language-task
         id: genitiv-hoeren
         languages: { source: de, target: en }
