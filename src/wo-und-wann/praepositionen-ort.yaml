@@ -51,9 +51,6 @@ blocks:
             correct: false
             info: "„Hinter“ heißt behind. Peter sagt on."
         explanation: on sagt, dass etwas auf einer Fläche steht.
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen des Ortes
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-ort/
   - type: section
     id: neu
     title: Wo die Kiste steht
@@ -139,9 +136,6 @@ blocks:
             right: in the bag
         explanation: on ist auf einer Fläche, next to ist daneben, behind ist dahinter und in ist drin.
         hint: Stell dir den Ort vor und frag dich, ob das Ding drin, auf, neben oder hinter dem Ort ist.
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen des Ortes
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-ort/
       - type: language-task
         id: ort-schreiben
         languages: { source: de, target: en }
@@ -175,18 +169,12 @@ blocks:
         items: [The, bag, is, behind, the, chair]
         explanation: Zuerst steht das Ding, dann is, dann die Präposition und zuletzt der Ort.
         hint: Das Ding steht zuerst. Die Präposition steht direkt vor dem Ort.
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen des Ortes
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-ort/
       - type: true-false
         id: ort-on
         text: "Mr Hill sagt: „The cap is under the table.“ Die Mütze liegt oben auf dem Tisch. Stimmt das?"
         answer: false
         hint: Schau in den Kasten „Merke“. Wo steht on, wo steht under?
         explanation: under heißt darunter. Für oben auf dem Tisch heißt es on the table.
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen des Ortes
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-ort/
       - type: language-task
         id: ort-hoeren
         languages: { source: de, target: en }

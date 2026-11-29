@@ -45,9 +45,6 @@ blocks:
             correct: false
             info: "„Am Samstag“ wäre on Saturday. Hier steht eine Uhrzeit."
         explanation: at steht bei einer Uhrzeit.
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen der Zeit
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-zeit/
   - type: section
     id: neu
     title: Drei Zeit-Behälter
@@ -122,9 +119,6 @@ blocks:
             right: at, der Punkt
         explanation: Monate und Jahre sind große Rahmen (in), Tage sind Flächen (on), Uhrzeiten sind Punkte (at).
         hint: Frag dich, ob die Zeitangabe lang ist (Monat), ein Tag ist oder eine genaue Uhrzeit.
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen der Zeit
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-zeit/
       - type: language-task
         id: zeit-schreiben
         languages: { source: de, target: en }
@@ -160,18 +154,12 @@ blocks:
         items: [The, fair, is, on, Saturday, at, ten, o'clock]
         explanation: Zuerst kommt, was stattfindet. Danach steht on mit dem Tag und zuletzt at mit der Uhrzeit.
         hint: Der Tag mit on steht vor der Uhrzeit mit at.
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen der Zeit
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-zeit/
       - type: true-false
         id: zeit-monday
         text: "Mr Hill schreibt „The lesson is in Monday.“ Stimmt das?"
         answer: false
         hint: Schau in das Bild der Zeit-Behälter. Welcher Zeit-Behälter gehört zu einem Tag?
         explanation: Monday ist ein einzelner Tag, also eine Fläche. Es heißt on Monday.
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen der Zeit
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-zeit/
       - type: language-task
         id: zeit-hoeren
         languages: { source: de, target: en }

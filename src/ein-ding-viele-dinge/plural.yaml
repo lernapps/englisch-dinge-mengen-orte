@@ -51,9 +51,6 @@ blocks:
             correct: false
             info: "ball ist die Einzahl, ein einzelner Ball. Bei drei Bällen brauchst du die Mehrzahl."
         explanation: Bei mehreren Dingen steht die Mehrzahl, der Plural. Er bekommt meistens ein -s und kein a.
-        links:
-          - title: Lernlandkarte Englisch · Plural der Nomen
-            url: https://lernapps.net/apps/map/englisch/c/plural/
   - type: section
     id: neu
     title: -s, -es, -ies und Überraschungskisten
@@ -132,9 +129,6 @@ blocks:
         distractors: [kein Plural]
         explanation: "-s ist die Regel für die meisten Wörter. Nach sh steht -es. Konsonant und y werden zu -ies. man ist eine Überraschungskiste."
         hint: Schau auf das Ende des Wortes. Sieht es aus wie die Wörter im Poster?
-        links:
-          - title: Lernlandkarte Englisch · Plural der Nomen
-            url: https://lernapps.net/apps/map/englisch/c/plural/
       - type: language-task
         id: plural-tabelle
         languages: { source: de, target: en }
@@ -183,9 +177,6 @@ blocks:
         answer: false
         hint: Schau in den Kasten „Merke“. Was steht vor einer Mehrzahl?
         explanation: Vor einer Mehrzahl steht kein a und kein an. Das Etikett heißt balls.
-        links:
-          - title: Lernlandkarte Englisch · Plural der Nomen
-            url: https://lernapps.net/apps/map/englisch/c/plural/
       - type: language-task
         id: plural-hoeren
         languages: { source: de, target: en }

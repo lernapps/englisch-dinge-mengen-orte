@@ -43,9 +43,6 @@ blocks:
             correct: false
             info: "„Alle“ ist everybody. Amir meint eine einzelne Person, die er nicht kennt."
         explanation: somebody ist ein Etikett ohne Nomen. Es steht für eine Person, die man nicht nennt.
-        links:
-          - title: Lernlandkarte Englisch · Zusammensetzungen mit some und any
-            url: https://lernapps.net/apps/map/englisch/c/somebody-anything/
   - type: section
     id: neu
     title: Anfang plus Ende ergibt ein Etikett ohne Nomen
@@ -122,9 +119,6 @@ blocks:
         distractors: [nowhere]
         explanation: some steht in Aussagen, any in Fragen, no verneint, every heißt „jeder“ oder „alle“.
         hint: Frag dich, ob es um eine Person, ein Ding oder einen Ort geht und welcher Anfang zum Satz passt.
-        links:
-          - title: Lernlandkarte Englisch · Zusammensetzungen mit some und any
-            url: https://lernapps.net/apps/map/englisch/c/somebody-anything/
       - type: language-task
         id: somebody-tabelle
         languages: { source: de, target: en }
@@ -179,9 +173,6 @@ blocks:
         answer: false
         hint: Schau in den Kasten „Merke“. Was machen nobody, nothing und nowhere schon selbst?
         explanation: nobody verneint schon. Es heißt Nobody has the list, ohne not.
-        links:
-          - title: Lernlandkarte Englisch · Zusammensetzungen mit some und any
-            url: https://lernapps.net/apps/map/englisch/c/somebody-anything/
       - type: language-task
         id: somebody-hoeren
         languages: { source: de, target: en }

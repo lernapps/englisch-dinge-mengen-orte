@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: "please heißt „bitte“. Es ist kein Etikett und steht am Ende."
         explanation: Das Etikett steht vor dem Nomen. the zeigt auf eine bestimmte Tür.
-        links:
-          - title: Lernlandkarte Englisch · Gebrauch des bestimmten Artikels
-            url: https://lernapps.net/apps/map/englisch/c/artikel-gebrauch/
       - type: text
         text: "**Das kannst du danach:** Du entscheidest, wann auf einer Kiste kein Etikett steht, und wann the nötig ist. Lies zuerst den Chat. Er hat dreizehn nummerierte Zeilen."
       - type: table
@@ -78,9 +75,6 @@ blocks:
             correct: false
             info: "Am Sonntag schickt Amir seine Fotos an Mr Hill."
         explanation: Das Konzert ist am Samstag. Die Zeitung erscheint nächsten Freitag.
-        links:
-          - title: Lernlandkarte Englisch · Gebrauch des bestimmten Artikels
-            url: https://lernapps.net/apps/map/englisch/c/artikel-gebrauch/
       - type: single-choice
         id: gebrauch-beleg
         text: "In welcher Zeile behauptet Ellie, dass Peter am Samstag lange im Bett liegt?"
@@ -95,9 +89,6 @@ blocks:
             correct: false
             info: "In Zeile 7 sagt Peter, dass er um acht frühstückt."
         explanation: "Zeile 6 sagt es: Ellie behauptet, dass Peter bis zehn im Bett ist."
-        links:
-          - title: Lernlandkarte Englisch · Gebrauch des bestimmten Artikels
-            url: https://lernapps.net/apps/map/englisch/c/artikel-gebrauch/
   - type: section
     id: neu
     title: Wann die Kiste kein Etikett braucht
@@ -187,9 +178,6 @@ blocks:
             right: The music of the band is great.
         explanation: Allgemeines und der Besuch von school als Aufgabe stehen ohne the. Ein bestimmtes Gebäude oder eine bestimmte Musik braucht the.
         hint: Frag dich bei jedem Satz, ob er allgemein ist oder ein bestimmtes Ding meint.
-        links:
-          - title: Lernlandkarte Englisch · Gebrauch des bestimmten Artikels
-            url: https://lernapps.net/apps/map/englisch/c/artikel-gebrauch/
       - type: language-task
         id: gebrauch-schreiben
         languages: { source: de, target: en }
@@ -229,18 +217,12 @@ blocks:
         items: [Is, Amir, at, school, today?]
         explanation: Die Frage beginnt mit Is, dann kommt die Person, danach at school ohne the und zuletzt today.
         hint: Die Frage beginnt mit Is.
-        links:
-          - title: Lernlandkarte Englisch · Gebrauch des bestimmten Artikels
-            url: https://lernapps.net/apps/map/englisch/c/artikel-gebrauch/
       - type: true-false
         id: gebrauch-schule
         text: "Amir schreibt: „I go to the bed after dinner.“ Er meint, dass er um zehn schlafen geht. Stimmt das?"
         answer: false
         hint: Schau in den Kasten „Merke“. Dort geht es darum, was man tut, nicht um das Gebäude oder Möbelstück.
         explanation: Bei schlafen gehen heißt es go to bed ohne the. Mit the würdest du zum Möbelstück gehen.
-        links:
-          - title: Lernlandkarte Englisch · Gebrauch des bestimmten Artikels
-            url: https://lernapps.net/apps/map/englisch/c/artikel-gebrauch/
       - type: language-task
         id: gebrauch-hoeren
         languages: { source: de, target: en }

@@ -47,9 +47,6 @@ blocks:
             correct: false
             info: "Das wäre auch ganz nah. that meint etwas Fernes."
         explanation: that ist das Wort für ein Ding, das weit weg ist.
-        links:
-          - title: Lernlandkarte Englisch · Demonstrativbegleiter
-            url: https://lernapps.net/apps/map/englisch/c/demonstrativ/
   - type: section
     id: neu
     title: this, these, that und those
@@ -125,9 +122,6 @@ blocks:
             right: those
         explanation: this und these zeigen auf Nahes, that und those auf Fernes. this und that stehen bei einem Ding, these und those bei mehreren.
         hint: Frag dich bei jeder Situation, ob das Ding nah oder fern ist und ob es eines oder mehrere sind.
-        links:
-          - title: Lernlandkarte Englisch · Demonstrativbegleiter
-            url: https://lernapps.net/apps/map/englisch/c/demonstrativ/
       - type: language-task
         id: demonstrativ-tabelle
         languages: { source: de, target: en }
@@ -174,9 +168,6 @@ blocks:
         answer: false
         hint: Schau in den Kasten „Merke“. Welches Wort steht vor mehreren Dingen?
         explanation: Zwei Bälle sind eine Mehrzahl. Dann heißt es these balls, auch wenn du sie in der Hand hältst.
-        links:
-          - title: Lernlandkarte Englisch · Demonstrativbegleiter
-            url: https://lernapps.net/apps/map/englisch/c/demonstrativ/
       - type: language-task
         id: demonstrativ-hoeren
         languages: { source: de, target: en }

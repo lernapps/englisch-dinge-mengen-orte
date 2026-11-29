@@ -46,9 +46,6 @@ blocks:
             correct: false
             info: "„Alle“ ist ein anderes Wort. Peter sagt nur, dass er ein paar Eier hat."
         explanation: some steht in Aussagen vor etwas, das da ist.
-        links:
-          - title: Lernlandkarte Englisch · Some, any und no
-            url: https://lernapps.net/apps/map/englisch/c/some-any/
   - type: section
     id: neu
     title: Das Etikett wechselt
@@ -126,9 +123,6 @@ blocks:
             right: no
         explanation: In Aussagen steht some, in Fragen any. In Verneinungen steht not any oder no.
         hint: Aussage, Frage oder Verneinung? Bei der Verneinung entscheidet, ob not im Satz steht.
-        links:
-          - title: Lernlandkarte Englisch · Some, any und no
-            url: https://lernapps.net/apps/map/englisch/c/some-any/
       - type: language-task
         id: some-schreiben
         languages: { source: de, target: en }
@@ -162,18 +156,12 @@ blocks:
         items: [Has, Sophie, got, any, juice?]
         explanation: Die Frage beginnt mit Has, dann kommt die Person, dann got, dann das Etikett any und zuletzt das Ding.
         hint: Eine Frage beginnt mit Has. Das Etikett steht direkt vor dem Ding.
-        links:
-          - title: Lernlandkarte Englisch · Some, any und no
-            url: https://lernapps.net/apps/map/englisch/c/some-any/
       - type: true-false
         id: some-verneinung
         text: "Mrs Parker sagt: „I haven't got some eggs.“ Stimmt das?"
         answer: false
         hint: Schau in den Kasten „Merke“. Welches Etikett klebt in einer Verneinung?
         explanation: In einer Verneinung steht any, nicht some. Es heißt I haven't got any eggs.
-        links:
-          - title: Lernlandkarte Englisch · Some, any und no
-            url: https://lernapps.net/apps/map/englisch/c/some-any/
       - type: language-task
         id: some-hoeren
         languages: { source: de, target: en }

@@ -48,9 +48,6 @@ blocks:
             correct: false
             info: "Von Kisten ist nicht die Rede. Es geht um Tassen und Tee."
         explanation: Die Tasse ist zählbar. So wird aus nicht zählbarem Kaffee etwas, das du zählen kannst.
-        links:
-          - title: Lernlandkarte Englisch · Mengenangaben mit of
-            url: https://lernapps.net/apps/map/englisch/c/mengen-mit-of/
   - type: section
     id: neu
     title: Ein Mengenwort plus of macht Nicht-Zählbares zählbar
@@ -130,18 +127,12 @@ blocks:
         distractors: [shoes]
         explanation: Tee trinkst du aus einer Tasse, Wasser aus einer Flasche. Kuchen schneidest du in Stücke, Reis ist in einem Beutel.
         hint: Überlege, wie du das jeweils im Alltag abfüllst oder isst.
-        links:
-          - title: Lernlandkarte Englisch · Mengenangaben mit of
-            url: https://lernapps.net/apps/map/englisch/c/mengen-mit-of/
       - type: ordering
         id: mengen-reihenfolge
         text: Bringe die Wörter in die richtige Reihenfolge, so dass ein Satz entsteht.
         items: [Amir, has, two, bottles, of, juice]
         explanation: Zuerst kommt die Person, dann has und die Zahl. Danach folgt das Mengenwort, dann of und zuletzt, was darin ist.
         hint: Das Mengenwort steht vor of, dann kommt, was darin ist.
-        links:
-          - title: Lernlandkarte Englisch · Mengenangaben mit of
-            url: https://lernapps.net/apps/map/englisch/c/mengen-mit-of/
       - type: language-task
         id: mengen-schreiben
         languages: { source: de, target: en }
@@ -180,9 +171,6 @@ blocks:
         answer: false
         hint: Schau in den Kasten „Merke“. Welches Wort bekommt das -s?
         explanation: Nur das Mengenwort bekommt das -s. Es heißt two cups of tea.
-        links:
-          - title: Lernlandkarte Englisch · Mengenangaben mit of
-            url: https://lernapps.net/apps/map/englisch/c/mengen-mit-of/
       - type: language-task
         id: mengen-hoeren
         languages: { source: de, target: en }

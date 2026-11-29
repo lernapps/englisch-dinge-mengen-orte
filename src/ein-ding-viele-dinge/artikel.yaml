@@ -57,9 +57,6 @@ blocks:
             correct: false
             info: "Bei vielen Dingen sagst du es anders. a steht nur vor einem einzelnen Ding."
         explanation: a ist das Etikett für ein einzelnes Ding. Es heißt „ein, eine“.
-        links:
-          - title: Lernlandkarte Englisch · Artikel a, an, the
-            url: https://lernapps.net/apps/map/englisch/c/artikel/
   - type: section
     id: neu
     title: a, an oder the auf dem Etikett
@@ -137,9 +134,6 @@ blocks:
         distractors: [a umbrella]
         explanation: Neues bekommt a oder an. Etwas, das alle kennen, bekommt the.
         hint: Frag dich bei jedem Satz, ob das Ding neu ist oder ob alle schon wissen, welches gemeint ist.
-        links:
-          - title: Lernlandkarte Englisch · Artikel a, an, the
-            url: https://lernapps.net/apps/map/englisch/c/artikel/
       - type: language-task
         id: artikel-laut
         languages: { source: de, target: en }
@@ -224,9 +218,6 @@ blocks:
         answer: false
         hint: Schau in den Kasten „Merke“. Wie sprichst du the vor einem Vokal-Laut?
         explanation: "Vor einem Vokal-Laut sprichst du the wie „di“: „di umbrella“. Vor einem Konsonant-Laut sagst du „de“."
-        links:
-          - title: Lernlandkarte Englisch · Artikel a, an, the
-            url: https://lernapps.net/apps/map/englisch/c/artikel/
       - type: language-task
         id: artikel-hoeren
         languages: { source: de, target: en }

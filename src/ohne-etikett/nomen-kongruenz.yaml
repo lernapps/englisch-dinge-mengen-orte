@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: "going passt nur mit einer Form von be, zum Beispiel Peter is going."
         explanation: Bei he, she, it und einem einzelnen Namen hängt am Verb ein -s. Gleich geht es darum, welche Form von be zu news und police passt.
-        links:
-          - title: Lernlandkarte Englisch · Kongruenz bei news und police
-            url: https://lernapps.net/apps/map/englisch/c/nomen-kongruenz/
       - type: text
         text: "**Das kannst du danach:** Du verbindest news, information, advice und police mit dem passenden Verb."
       - type: text
@@ -69,9 +66,6 @@ blocks:
             correct: false
             info: "Am Freitag erscheint die Zeitung, aber der Besuch ist an einem anderen Tag."
         explanation: Die Polizei kommt am Dienstag.
-        links:
-          - title: Lernlandkarte Englisch · Kongruenz bei news und police
-            url: https://lernapps.net/apps/map/englisch/c/nomen-kongruenz/
       - type: single-choice
         id: kongruenz-beleg
         text: "In welchem Abschnitt steht, was man auf dem Fahrrad tragen soll?"
@@ -86,9 +80,6 @@ blocks:
             correct: false
             info: "Abschnitt 3 sagt, wo es mehr Informationen gibt."
         explanation: "Abschnitt 2 enthält den Rat: ein Helm, Licht und der Blick nach links und rechts."
-        links:
-          - title: Lernlandkarte Englisch · Kongruenz bei news und police
-            url: https://lernapps.net/apps/map/englisch/c/nomen-kongruenz/
   - type: section
     id: neu
     title: Ein Glas, eine Kistengruppe
@@ -175,9 +166,6 @@ blocks:
             info: "information ist ein Glas. Mit some ist der Satz richtig."
         explanation: Gläser (news, advice, information) bleiben in der Einzahl und haben kein a. police nimmt das Verb in der Mehrzahl.
         hint: Welches Nomen ist ein Glas, welches eine Kistengruppe?
-        links:
-          - title: Lernlandkarte Englisch · Kongruenz bei news und police
-            url: https://lernapps.net/apps/map/englisch/c/nomen-kongruenz/
       - type: matching
         id: kongruenz-zuordnen
         text: Welcher englische Ausdruck passt? Ordne zu.
@@ -192,9 +180,6 @@ blocks:
             right: a piece of news
         explanation: Bei Gläsern zählst du mit a piece of. Bei police sagst du für eine Person a police officer.
         hint: Welche der vier Nomen sind Gläser? Dort steht a piece of.
-        links:
-          - title: Lernlandkarte Englisch · Kongruenz bei news und police
-            url: https://lernapps.net/apps/map/englisch/c/nomen-kongruenz/
       - type: language-task
         id: kongruenz-schreiben
         languages: { source: de, target: en }
@@ -228,9 +213,6 @@ blocks:
         answer: false
         hint: Schau in den Kasten „Merke“. Kann information ein Plural-s haben?
         explanation: information ist ein Glas und hat kein Plural-s. Es heißt three pieces of information.
-        links:
-          - title: Lernlandkarte Englisch · Kongruenz bei news und police
-            url: https://lernapps.net/apps/map/englisch/c/nomen-kongruenz/
       - type: language-task
         id: kongruenz-hoeren
         languages: { source: de, target: en }

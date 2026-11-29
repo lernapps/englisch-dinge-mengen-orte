@@ -52,9 +52,6 @@ blocks:
             correct: false
             info: "Ein Ei und Zucker sind verschieden. Ein Ei kannst du zählen, Zucker nicht."
         explanation: Zählbares liegt in Kisten, Nicht-Zählbares in Gläsern.
-        links:
-          - title: Lernlandkarte Englisch · Much, many, a lot of
-            url: https://lernapps.net/apps/map/englisch/c/much-many/
   - type: section
     id: neu
     title: many für Kisten, much für Gläser
@@ -134,9 +131,6 @@ blocks:
             info: "Käse kannst du nicht zählen. Er kommt in ein Glas."
         explanation: Zählbare Dinge (books, bags) stehen mit many oder a few. Nicht zählbare Dinge (rice, cheese) stehen mit much oder a little.
         hint: Kannst du das Ding zählen? Dann Kiste. Wenn nicht, dann Glas.
-        links:
-          - title: Lernlandkarte Englisch · Much, many, a lot of
-            url: https://lernapps.net/apps/map/englisch/c/much-many/
       - type: language-task
         id: much-schreiben
         languages: { source: de, target: en }
@@ -174,9 +168,6 @@ blocks:
         answer: false
         hint: Schau in den Kasten „Merke“. Für welches Etikett steht much?
         explanation: apples sind zählbar, also eine Kiste. Dafür sagst du many oder a lot of, nicht much.
-        links:
-          - title: Lernlandkarte Englisch · Much, many, a lot of
-            url: https://lernapps.net/apps/map/englisch/c/much-many/
       - type: language-task
         id: much-hoeren
         languages: { source: de, target: en }
