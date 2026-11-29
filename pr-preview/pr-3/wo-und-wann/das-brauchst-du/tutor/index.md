@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Das brauchst du hier“
 
-Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat keine Aufgabe. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/to-be/, https://lernapps.net/apps/map/englisch/c/datum/, https://lernapps.net/apps/map/englisch/c/uhrzeit/
+Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/to-be/, https://lernapps.net/apps/map/englisch/c/datum/, https://lernapps.net/apps/map/englisch/c/uhrzeit/
 
 Die Formen von be, die Wochentage, Monate und Uhrzeiten noch einmal kurz, bevor die Klasse den Lagerraum einräumt und den Schulkalender füllt.
 
@@ -57,30 +57,28 @@ Klassenzimmer-Poster · Die Formen von be:
 
 **Ich kann Wochentage, Monate, Datum und Jahreszahlen sagen und schreiben.** Du brauchst das für den Schulkalender. Wiederhole es auf der [Seite zu Wochentagen, Monaten und Datum](https://lernapps.net/apps/map/englisch/c/datum/) der Lernlandkarte.
 
-Schulkalender · Wochentage:
-- Englisch | Deutsch
-- Monday | Montag
-- Tuesday | Dienstag
-- Wednesday | Mittwoch
-- Thursday | Donnerstag
-- Friday | Freitag
-- Saturday | Samstag
-- Sunday | Sonntag
+Vokabeln (Englisch – Deutsch): Schulkalender · Wochentage
+- Monday – Montag
+- Tuesday – Dienstag
+- Wednesday – Mittwoch
+- Thursday – Donnerstag
+- Friday – Freitag
+- Saturday – Samstag
+- Sunday – Sonntag
 
-Schulkalender · Monate:
-- Englisch | Deutsch
-- January | Januar
-- February | Februar
-- March | März
-- April | April
-- May | Mai
-- June | Juni
-- July | Juli
-- August | August
-- September | September
-- October | Oktober
-- November | November
-- December | Dezember
+Vokabeln (Englisch – Deutsch): Schulkalender · Monate
+- January – Januar
+- February – Februar
+- March – März
+- April – April
+- May – Mai
+- June – Juni
+- July – Juli
+- August – August
+- September – September
+- October – Oktober
+- November – November
+- December – Dezember
 
 **Ich kann die Uhrzeit sagen und nach ihr fragen (half past seven, a quarter to eight).** Du brauchst das für Zeitangaben mit at. Wiederhole es auf der [Seite zur Uhrzeit](https://lernapps.net/apps/map/englisch/c/uhrzeit/) der Lernlandkarte.
 
